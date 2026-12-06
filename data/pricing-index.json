@@ -45,7 +45,7 @@
       },
       {
         "key": "business",
-        "name": "Multi-Truck",
+        "name": "Business",
         "monthlyPriceUsd": 349,
         "yearlyPriceUsd": 3490,
         "includedUnits": 2500,
@@ -1147,20 +1147,20 @@
         "plan": "Trillet Studio",
         "included": "1,000 minutes/mo, up to 3 clients, 3 numbers, 2,000 workflow runs",
         "price": "$99/mo",
-        "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
+        "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
       },
       "plans": [
         {
           "plan": "Trillet Studio",
           "included": "1,000 minutes/mo, up to 3 clients, 3 numbers, 2,000 workflow runs",
           "price": "$99/mo",
-          "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
+          "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
         },
         {
           "plan": "Trillet Agency",
           "included": "3,000 minutes/mo, unlimited workspaces, 10 numbers, 10,000 workflow runs",
           "price": "$299/mo",
-          "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
+          "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
         },
         {
           "plan": "Enterprise",
@@ -1169,7 +1169,7 @@
           "overage": null
         }
       ],
-      "standoutFact": "Trillet is a white-label agency voice AI platform starting at Trillet Studio ($99/mo for 1,000 minutes, up to 3 client workspaces) and Trillet Agency ($299/mo for 3,000 minutes, unlimited workspaces), with $0.12/min AI overage (+1.5¢/min on Trillet numbers, $0.05/min transferred), SMS at $0.02/segment, and extra numbers at $4.99/mo."
+      "standoutFact": "Trillet is a white-label agency voice AI platform starting at Trillet Studio ($99/mo for 1,000 minutes, up to 3 client workspaces) and Trillet Agency ($299/mo for 3,000 minutes, unlimited workspaces), with $0.12/min AI overage (+1.5\u00a2/min on Trillet numbers, $0.05/min transferred), SMS at $0.02/segment, and extra numbers at $4.99/mo."
     },
     {
       "key": "skipcalls",

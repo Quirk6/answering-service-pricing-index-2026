@@ -1,7 +1,7 @@
 vendor,status,entry_plan,included,entry_price,overage,billing_unit,verified_on,source_url
 OnCrew (Starter),published,Starter,250 minutes,$49/mo,$0.49/minute,per minute,2026-12-06,https://oncrew.ai/pricing
 OnCrew (Pro),published,Pro,"1,000 minutes",$149/mo,$0.39/minute,per minute,2026-12-06,https://oncrew.ai/pricing
-OnCrew (Multi-Truck),published,Multi-Truck,"2,500 minutes",$349/mo,$0.29/minute,per minute,2026-12-06,https://oncrew.ai/pricing
+OnCrew (Business),published,Business,"2,500 minutes",$349/mo,$0.29/minute,per minute,2026-12-06,https://oncrew.ai/pricing
 VoiceNation,published,"People Answering, 50 minutes",50 minutes,$165/mo,$2.85 per extra minute,per minute (People Answering) or per call (AI Answering),2026-11-01,https://www.voicenation.com/pricing/
 Posh,published,Chic,0 minutes,$65.00/mo,$2.30 per minute,per receptionist minute,2026-10-02,https://posh.com/pricing/
 PATLive,published,Pay as you go,0 minutes,$49/mo,$2.99 per minute,per receptionist minute,2026-12-06,https://www.patlive.com/pricing/
