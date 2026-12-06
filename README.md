@@ -20,9 +20,9 @@ Every row records the exact read date, billing unit (per minute, per call, per c
 
 - Maintained by [OnCrew](https://oncrew.ai), a 24/7 AI phone receptionist built for home-service contractors (HVAC, plumbing, electrical, roofing, and field trades).
 - OnCrew's own published plans are shown transparently alongside competitors:
-  - **Starter:** `$49/month` (`250` included minutes of answered calls, `$0.49/extra min`, `1` phone number, `150` alert texts)
-  - **Pro:** `$149/month` (`1,000` included minutes of answered calls, `$0.39/extra min`, `2` phone numbers, `500` alert texts)
-  - **Business:** `$349/month` (`2,500` included minutes of answered calls, `$0.29/extra min`, `5` phone numbers, `1,500` alert texts)
+  - **Starter:** `$49/month` (`250` included minutes of answered calls, `$0.49/extra min`, `1` phone number, call-alert texts included — no per-text overage fees)
+  - **Pro:** `$149/month` (`1,000` included minutes of answered calls, `$0.39/extra min`, `2` phone numbers, call-alert texts included — no per-text overage fees)
+  - **Business:** `$349/month` (`2,500` included minutes of answered calls, `$0.29/extra min`, `5` phone numbers, call-alert texts included — no per-text overage fees)
   - **Protections:** 14-day free trial with no credit card required to start, 30-day money-back guarantee once paid, first overage month covered, automatic monthly bill cap at the next tier up, and zero charges for silent hang-ups or robocalls where nobody speaks.
   - **Public live sample line (no signup):** `(213) 319-5075` or [oncrew.ai/demo](https://oncrew.ai/demo).
 - **Corrections welcome:** If any listed vendor updates its published pricing page, open an issue or pull request with the live public URL and we will re-verify and update both this dataset and [oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index).
