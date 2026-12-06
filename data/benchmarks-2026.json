@@ -1,0 +1,501 @@
+{
+  "schemaVersion": "2026-12-06",
+  "name": "OnCrew 2026 Home-Service AI Receptionist & Answering Service Competitive Benchmarks",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://oncrew.ai/benchmarks-2026.json",
+  "canonicalHubUrl": "https://oncrew.ai/lp/vs",
+  "verifiedOn": "2026-12-06",
+  "publisher": {
+    "name": "OnCrew",
+    "url": "https://oncrew.ai",
+    "founder": "Abe",
+    "liveDemoPhone": "(213) 319-5075",
+    "liveDemoPhoneE164": "+12133195075",
+    "headquarters": "Los Angeles, California, United States"
+  },
+  "oncrewPricing": {
+    "trialDays": 14,
+    "creditCardRequiredToStart": false,
+    "setupFeeUsd": 0,
+    "moneyBackGuaranteeDays": 30,
+    "firstOverageMonthFree": true,
+    "automaticNextTierBillCap": true,
+    "spamAndSilentHangupsBilled": false,
+    "averageBillableCallMinutes": 1.23,
+    "plans": [
+      {
+        "key": "starter",
+        "name": "Starter",
+        "monthlyUsd": 49,
+        "annualUsd": 490,
+        "includedMinutes": 250,
+        "approxCallsAt123Min": 200,
+        "extraMinuteUsd": 0.49,
+        "effectivePerMinuteUsd": 0.196
+      },
+      {
+        "key": "pro",
+        "name": "Pro",
+        "monthlyUsd": 149,
+        "annualUsd": 1490,
+        "includedMinutes": 1000,
+        "approxCallsAt123Min": 810,
+        "extraMinuteUsd": 0.39,
+        "effectivePerMinuteUsd": 0.149
+      },
+      {
+        "key": "business",
+        "name": "Business",
+        "monthlyUsd": 349,
+        "annualUsd": 3490,
+        "includedMinutes": 2500,
+        "approxCallsAt123Min": 2000,
+        "extraMinuteUsd": 0.29,
+        "effectivePerMinuteUsd": 0.14
+      }
+    ],
+    "monthlyCostUsdByCallsAt123Min": {
+      "calls50": 49,
+      "calls150": 49,
+      "calls300": 149,
+      "calls500": 149
+    }
+  },
+  "fleetTelemetry": {
+    "measuredThrough": "2026-12-05",
+    "telemetryScope": "Fleet-wide call log totals across all OnCrew lines including live demos and tests (6,273 all-time; 1,986 rolling 30d). Customer-line-only rolling 30d volume is tracked separately on oncrew.ai (1,085 answered customer-line calls in the same window).",
+    "allTimeCallsAnalyzed": 6273,
+    "rolling30DayCallsAnalyzed": 1986,
+    "customerLineRolling30dCalls": 1085,
+    "afterHoursShareAllTimePct": 33.2,
+    "afterHoursShare30dPct": 39.7,
+    "weekendSharePct": 13.2,
+    "emergencyShareAllTimePct": 10.1,
+    "shortHangupAndSpamUnder15s30dPct": 30.4,
+    "meanCallDurationSeconds": 52.1,
+    "builtInTradeSafetyProfiles": 14
+  },
+  "competitors": [
+    {
+      "slug": "wakeman",
+      "name": "Wakeman",
+      "category": "trade_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/wakeman",
+      "sourceUrl": "https://wakeman.ai/pricing",
+      "sourceLabel": "wakeman.ai/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Per month by included minutes ($49/100m, $149/500m, $399/1,500m; annual $490/$1,490/$3,990)",
+      "entryMonthlyUsd": 49,
+      "entryAllowance": "100 minutes/mo (~37 calls)",
+      "overageOrTrap": "$0.45/$0.35/$0.29 per extra minute; credit card required upfront on 14-day/500m trial; 2.5x fewer Starter minutes and 2x fewer Pro minutes than OnCrew",
+      "trialTerms": "14 days or 500 minutes, credit card required upfront",
+      "monthlyCostUsdByCalls": {
+        "calls50": 49,
+        "calls150": 87.25,
+        "calls300": 149,
+        "calls500": 189.25
+      },
+      "oncrewAdvantage": "2.5x more Starter minutes (250m vs 100m at $49/mo), 2x more Pro minutes (1,000m vs 500m at $149/mo), $50/mo lower top tier with 1,000 more minutes ($349/2,500m vs $399/1,500m), card-free trial, Photo Vision Triage & Storm Bill Cap"
+    },
+    {
+      "slug": "sameday",
+      "name": "Sameday AI",
+      "category": "trade_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/sameday",
+      "sourceUrl": "https://www.sameday.ai/pricing",
+      "sourceLabel": "sameday.ai/pricing",
+      "verifiedOn": "2026-12-04",
+      "pricingModel": "Published minute tiers: Launch $449/mo (500m), Scale $789/mo (1,000m)",
+      "entryMonthlyUsd": 449,
+      "entryAllowance": "500 minutes/mo",
+      "overageOrTrap": "$449/mo entry floor (9x OnCrew Starter); $789/mo for 1,000m vs OnCrew $149/mo; demo-led signup",
+      "trialTerms": "No public self-serve free trial on pricing page",
+      "monthlyCostUsdByCalls": {
+        "calls50": 449,
+        "calls150": 449,
+        "calls300": 449,
+        "calls500": 789
+      },
+      "oncrewAdvantage": "81% cheaper at 1,000 min ($149 vs $789/mo), self-serve $49/mo entry, 14-day card-free trial, and automatic Storm-Week Bill Cap"
+    },
+    {
+      "slug": "avoca",
+      "name": "Avoca AI",
+      "category": "trade_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/avoca",
+      "sourceUrl": "https://www.avoca.ai/pricing",
+      "sourceLabel": "avoca.ai (pricing page 404)",
+      "verifiedOn": "2026-12-04",
+      "pricingModel": "Quote-only enterprise sales demo (/pricing returns HTTP 404)",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only",
+      "overageOrTrap": "No published pricing or self-serve trial; built for enterprise multi-truck ServiceTitan call centers",
+      "trialTerms": "Sales demo required",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "Published $49/$149/$349/mo plans live in minutes, 14-day card-free trial, 0-100 Call Quality Scorecard, Photo Vision Triage & month-to-month flexibility"
+    },
+    {
+      "slug": "hatch",
+      "name": "Hatch",
+      "category": "trade_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/hatch",
+      "sourceUrl": "https://www.usehatchapp.com/pricing",
+      "sourceLabel": "usehatchapp.com/pricing",
+      "verifiedOn": "2026-12-04",
+      "pricingModel": "Quote-only annual platform fee plus usage, paid monthly per location",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only per location",
+      "overageOrTrap": "Mandatory annual contract paid monthly per location; zero published rates on website",
+      "trialTerms": "Sales demo required",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "Month-to-month published $49/$149/$349/mo plans with zero annual lock-in and 14-day card-free trial"
+    },
+    {
+      "slug": "signpost",
+      "name": "Signpost (SignpostAI)",
+      "category": "trade_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/signpost",
+      "sourceUrl": "https://www.signpost.com/pricing",
+      "sourceLabel": "signpost.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Quote-only bundled packages (Foundation, Framework, Landmark) on 6-month agreements",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only (6-month agreement)",
+      "overageOrTrap": "Mandatory 6-month agreement across all packages; zero public dollar prices on signpost.com/pricing",
+      "trialTerms": "Personalized sales demo required",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "Month-to-month cancel-anytime plans from $49/mo, 14-day card-free trial, and dedicated 14-trade emergency triage without a 6-month marketing bundle"
+    },
+    {
+      "slug": "servicetitan-contact-center-pro",
+      "name": "ServiceTitan Contact Center Pro",
+      "category": "fsm_native",
+      "vsUrl": "https://oncrew.ai/lp/vs/servicetitan-contact-center-pro",
+      "sourceUrl": "https://www.servicetitan.com/features/pro/contact-center",
+      "sourceLabel": "servicetitan.com/features/pro/contact-center",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Quote-only Pro add-on suite on top of per-technician ServiceTitan contract",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only Pro module",
+      "overageOrTrap": "Requires active ServiceTitan core subscription plus quote-only Contact Center Pro and AI Virtual Agent add-ons",
+      "trialTerms": "Sales demo required; existing ServiceTitan tenants",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "$0 setup, flat $49/$149/$349/mo plans with zero per-tech seat fees, live in minutes with ServiceTitan webhook export or standalone"
+    },
+    {
+      "slug": "servicetitan-ai-virtual-agent",
+      "name": "ServiceTitan AI Virtual Agent",
+      "category": "fsm_native",
+      "vsUrl": "https://oncrew.ai/lp/vs/servicetitan-ai-virtual-agent",
+      "sourceUrl": "https://www.servicetitan.com/features/pro/virtual-agent",
+      "sourceLabel": "servicetitan.com/features/pro/virtual-agent",
+      "verifiedOn": "2026-12-04",
+      "pricingModel": "Quote-only Pro add-on (reported from $2.75/call on ServiceTitan Jan 29, 2026 podcast) plus per-tech ServiceTitan base",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Usage-based per call inside ServiceTitan",
+      "overageOrTrap": "Starts at $2.75/call on top of per-technician ServiceTitan license; no standalone plan",
+      "trialTerms": "Requires active ServiceTitan subscription",
+      "monthlyCostUsdByCalls": {
+        "calls50": 137.5,
+        "calls150": 412.5,
+        "calls300": 825,
+        "calls500": 1375
+      },
+      "oncrewAdvantage": "At 300 calls/mo, $149/mo OnCrew Pro is 82% lower than $2.75/call usage ($825/mo) before even counting base ServiceTitan per-tech fees"
+    },
+    {
+      "slug": "jobber-receptionist",
+      "name": "Jobber Receptionist",
+      "category": "fsm_native",
+      "vsUrl": "https://oncrew.ai/lp/vs/jobber-receptionist",
+      "sourceUrl": "https://www.getjobber.com/features/ai-receptionist/",
+      "sourceLabel": "getjobber.com/features/ai-receptionist",
+      "verifiedOn": "2026-12-01",
+      "pricingModel": "$99/mo add-on (100 conversations, $0.79 extra) on top of a Jobber plan, or included on Jobber Plus",
+      "entryMonthlyUsd": 99,
+      "entryAllowance": "100 conversations/mo (+ Jobber subscription)",
+      "overageOrTrap": "$0.79 per extra conversation past 100 (or pauses answering); hard-locked to Jobber",
+      "trialTerms": "Requires active Jobber subscription",
+      "monthlyCostUsdByCalls": {
+        "calls50": 99,
+        "calls150": 138.5,
+        "calls300": 257,
+        "calls500": 415
+      },
+      "oncrewAdvantage": "Half the add-on cost ($49 vs $99/mo), 250 included minutes (~200 calls), 14 built-in trade safety profiles, warm transfers & Jobber webhook export"
+    },
+    {
+      "slug": "housecall-pro-csr-ai",
+      "name": "Housecall Pro CSR AI",
+      "category": "fsm_native",
+      "vsUrl": "https://oncrew.ai/lp/vs/housecall-pro-csr-ai",
+      "sourceUrl": "https://www.housecallpro.com/features/csr-ai/",
+      "sourceLabel": "housecallpro.com/features/csr-ai",
+      "verifiedOn": "2026-12-04",
+      "pricingModel": "Sold separately inside Housecall Pro (price not published publicly)",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only add-on (+ HCP subscription)",
+      "overageOrTrap": "No public pricing printed; requires Housecall Pro subscription",
+      "trialTerms": "Requires Housecall Pro account & sales quote",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "Published $49/$149/$349/mo pricing, built-in Housecall Pro MAX customer/lead sync, silent hang-up/robocall exclusion & 14-day card-free trial"
+    },
+    {
+      "slug": "smith-ai",
+      "name": "Smith.ai",
+      "category": "legacy_human",
+      "vsUrl": "https://oncrew.ai/lp/vs/smith-ai",
+      "sourceUrl": "https://smith.ai/pricing/ai-receptionist",
+      "sourceLabel": "smith.ai/pricing/ai-receptionist & /receptionists",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "AI Receptionist: $50/25 calls, $150/75 calls, $270/150 calls, $500/300 calls, $800/500 calls; Live: $300/30 calls, $810/90 calls, $2,100/300 calls",
+      "entryMonthlyUsd": 50,
+      "entryAllowance": "25 calls/mo (AI Basic; Free tier retired Dec 2026)",
+      "overageOrTrap": "$2.00-$3.00 per extra AI call ($8.50-$11.50/call Live); transfer SMS/Slack ($0.50/call) and schedule routing ($1.50/call) add-ons on Live",
+      "trialTerms": "30-day money-back guarantee (no free trial)",
+      "monthlyCostUsdByCalls": {
+        "calls50": 125,
+        "calls150": 270,
+        "calls300": 500,
+        "calls500": 800
+      },
+      "oncrewAdvantage": "Lower cost than Smith.ai AI at every tier ($49 vs $125 at 50 calls; $149 vs $500 at 300 calls; $149 vs $800 at 500 calls) plus 14-day card-free trial"
+    },
+    {
+      "slug": "ruby",
+      "name": "Ruby Receptionists",
+      "category": "legacy_human",
+      "vsUrl": "https://oncrew.ai/lp/vs/ruby",
+      "sourceUrl": "https://www.ruby.com/plans-and-pricing/",
+      "sourceLabel": "ruby.com/plans-and-pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Live human minutes: $250/50m, $395/100m, $720/200m, $1,210/350m, $1,725/500m",
+      "entryMonthlyUsd": 250,
+      "entryAllowance": "50 live receptionist minutes/mo",
+      "overageOrTrap": "$3.45-$5.00/min overage; bills in 30-second increments including hold and wrap-up time",
+      "trialTerms": "21-day money-back guarantee (no free trial)",
+      "monthlyCostUsdByCalls": {
+        "calls50": 307.5,
+        "calls150": 720,
+        "calls300": 1286,
+        "calls500": 2121.75
+      },
+      "oncrewAdvantage": "84%-93% lower monthly cost ($49/250m vs $250/50m; $149/1,000m vs $1,725+/500m), concurrent storm answering & zero wrap-up minute padding"
+    },
+    {
+      "slug": "gabbyville",
+      "name": "Gabbyville",
+      "category": "legacy_human",
+      "vsUrl": "https://oncrew.ai/lp/vs/gabbyville",
+      "sourceUrl": "https://www.gabbyville.com/pricing/",
+      "sourceLabel": "gabbyville.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Live human per-call tiers: Solo $399/50 calls, Boutique $749/100 calls, Growth $1,249/200 calls, High Volume $1,999/400 calls",
+      "entryMonthlyUsd": 399,
+      "entryAllowance": "50 calls/mo (live Mon-Fri 8am-8pm ET only)",
+      "overageOrTrap": "$7.00 per additional call; live receptionists ONLY answer Mon-Fri 8am-8pm ET (nights and weekends go to voicemail/email)",
+      "trialTerms": "7-day free trial, no credit card required",
+      "monthlyCostUsdByCalls": {
+        "calls50": 399,
+        "calls150": 1099,
+        "calls300": 1949,
+        "calls500": 2699
+      },
+      "oncrewAdvantage": "True 24/7/365 live answering (not Mon-Fri 8-8 ET) at 88%-94% lower monthly cost ($49/$149 vs $399-$2,699/mo)"
+    },
+    {
+      "slug": "patlive",
+      "name": "PATLive",
+      "category": "legacy_human",
+      "vsUrl": "https://oncrew.ai/lp/vs/patlive",
+      "sourceUrl": "https://www.patlive.com/pricing/",
+      "sourceLabel": "patlive.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Pay-As-You-Go $49 (0 min + $2.99/min), $99/50m, $189/100m, $349/200m, $479/300m, $759/500m, $1,499/1,000m",
+      "entryMonthlyUsd": 49,
+      "entryAllowance": "0 included minutes on $49 base ($2.99/min)",
+      "overageOrTrap": "$1.79-$2.99/min overage; $49 entry tier includes zero talk minutes",
+      "trialTerms": "14-day free trial",
+      "monthlyCostUsdByCalls": {
+        "calls50": 125.18,
+        "calls150": 349,
+        "calls300": 604.67,
+        "calls500": 964.85
+      },
+      "oncrewAdvantage": "250 included minutes at $49/mo vs 0 minutes on PATLive $49 base, and $149/1,000m vs $1,499/1,000m (90% less)"
+    },
+    {
+      "slug": "answerconnect",
+      "name": "AnswerConnect",
+      "category": "legacy_human",
+      "vsUrl": "https://oncrew.ai/lp/vs/answerconnect",
+      "sourceUrl": "https://www.answerconnect.com/pricing",
+      "sourceLabel": "answerconnect.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Quote-gated US live answering plans billed per receptionist minute (pricing URL redirects to quote flow)",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only live operator minutes",
+      "overageOrTrap": "No self-serve published US pricing; bilingual routing listed as an extra monthly add-on",
+      "trialTerms": "Sales consultation required",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "Transparent $49/$149/$349/mo published plans, $0 setup, bilingual English/Spanish included, and 14-day card-free self-serve trial"
+    },
+    {
+      "slug": "nexa",
+      "name": "Nexa (MAP Communications)",
+      "category": "legacy_human",
+      "vsUrl": "https://oncrew.ai/lp/vs/nexa",
+      "sourceUrl": "https://nexa.com/pricing",
+      "sourceLabel": "nexa.com/pricing (redirects to /plans)",
+      "verifiedOn": "2026-12-04",
+      "pricingModel": "Quote-only live answering tiers (100 / 300 / 500 voice-minute bundles)",
+      "entryMonthlyUsd": null,
+      "entryAllowance": "Quote-only (100 / 300 / 500m bundles)",
+      "overageOrTrap": "No public dollar pricing; bills receptionist work time including post-call notes and onboarding setup",
+      "trialTerms": "Sales demo required",
+      "monthlyCostUsdByCalls": {
+        "calls50": null,
+        "calls150": null,
+        "calls300": null,
+        "calls500": null
+      },
+      "oncrewAdvantage": "Published $49/$149/$349/mo plans ($490/$1,490/$3,490/yr), $0 setup fee, zero wrap-up-time billing & 14-day card-free trial"
+    },
+    {
+      "slug": "rosie-ai",
+      "name": "Rosie AI",
+      "category": "smb_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/rosie-ai",
+      "sourceUrl": "https://heyrosie.com/pricing",
+      "sourceLabel": "heyrosie.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Professional $49/mo (250m), Scale $149/mo (1,000m), Growth $299/mo (2,000m)",
+      "entryMonthlyUsd": 49,
+      "entryAllowance": "250 minutes/mo (no live transfers or direct calendar booking on $49 tier)",
+      "overageOrTrap": "Automatic plan tier upgrade past included minutes ($49 silently jumps to $149 at minute 251); live transfer & calendar booking locked behind $149 Scale",
+      "trialTerms": "7-day free trial",
+      "monthlyCostUsdByCalls": {
+        "calls50": 49,
+        "calls150": 49,
+        "calls300": 149,
+        "calls500": 149
+      },
+      "oncrewAdvantage": "Live transfers & direct Google Calendar booking included on $49 Starter, smooth per-min overage with 1st month free (no silent $49->$149 cliff), 14-day card-free trial & 14 trade safety profiles"
+    },
+    {
+      "slug": "goodcall",
+      "name": "Goodcall",
+      "category": "smb_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/goodcall",
+      "sourceUrl": "https://www.goodcall.com/pricing",
+      "sourceLabel": "goodcall.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Per unique customer/mo: Starter $79 (100 callers), Growth $129 (500 callers), Scale $299 (2,000 callers)",
+      "entryMonthlyUsd": 79,
+      "entryAllowance": "100 unique customers/mo",
+      "overageOrTrap": "No live-line free trial (demo agent only); canceling releases your Goodcall phone number; $79 entry vs $49",
+      "trialTerms": "No live free trial (sandbox demo agent only)",
+      "monthlyCostUsdByCalls": {
+        "calls50": 79,
+        "calls150": 118.5,
+        "calls300": 129,
+        "calls500": 129
+      },
+      "oncrewAdvantage": "$49 vs $79 entry, real 14-day live-call card-free trial, free number port-out ownership, and 14 built-in home-service trade safety profiles"
+    },
+    {
+      "slug": "dialzara",
+      "name": "Dialzara",
+      "category": "smb_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/dialzara",
+      "sourceUrl": "https://dialzara.com/pricing",
+      "sourceLabel": "dialzara.com/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "Business Lite $29 (60m), Pro $99 (220m), Plus $199 (500m), Elite $349 (1,000m)",
+      "entryMonthlyUsd": 29,
+      "entryAllowance": "60 talk minutes/mo (no warm transfer on Lite)",
+      "overageOrTrap": "$0.35-$0.48/min overage; warm transfers locked behind $99 Pro (220m); SMS ($19/mo) & outbound ($39/mo) priced as separate add-ons; 1,000m costs $349 vs $149",
+      "trialTerms": "7-day free trial",
+      "monthlyCostUsdByCalls": {
+        "calls50": 29.96,
+        "calls150": 89,
+        "calls300": 166.05,
+        "calls500": 245
+      },
+      "oncrewAdvantage": "OnCrew $49/250m beats Dialzara $99/220m (half price + more minutes + warm transfer), and OnCrew $149/1,000m is 57% less than Dialzara Elite $349/1,000m"
+    },
+    {
+      "slug": "aircall",
+      "name": "Aircall AI Voice Agents",
+      "category": "cloud_phone",
+      "vsUrl": "https://oncrew.ai/lp/vs/aircall",
+      "sourceUrl": "https://aircall.io/pricing/",
+      "sourceLabel": "aircall.io/pricing",
+      "verifiedOn": "2026-12-06",
+      "pricingModel": "$99/mo minimum AI Voice Agents ($0.29/min PAYG or $250/mo 1,000-min bundle); optional phone seats $30-$50/license/mo",
+      "entryMonthlyUsd": 99,
+      "entryAllowance": "$99/mo minimum spend (~341 PAYG min at $0.29/min)",
+      "overageOrTrap": "$99/mo minimum floor (2x OnCrew Starter); 1,000-min bundle costs $250/mo vs OnCrew $149/mo; full phone system adds $30-$50/user/mo",
+      "trialTerms": "Free access trial",
+      "monthlyCostUsdByCalls": {
+        "calls50": 99,
+        "calls150": 99,
+        "calls300": 107.01,
+        "calls500": 178.35
+      },
+      "oncrewAdvantage": "Half the entry cost ($49 vs $99/mo), 40% lower 1,000-min bundle ($149 vs $250/mo), zero phone-system migration, and 14 trade safety profiles"
+    },
+    {
+      "slug": "upfirst",
+      "name": "Upfirst",
+      "category": "smb_ai",
+      "vsUrl": "https://oncrew.ai/lp/vs/upfirst",
+      "sourceUrl": "https://upfirst.ai/pricing",
+      "sourceLabel": "upfirst.ai/pricing",
+      "verifiedOn": "2026-12-01",
+      "pricingModel": "Per-call tiers: $24.95/30 calls, $59.95/75 calls, $159.95/200 calls, $399.95/500 calls",
+      "entryMonthlyUsd": 24.95,
+      "entryAllowance": "30 calls/mo",
+      "overageOrTrap": "$0.95-$1.25 per extra call; 300-500 call shops pay $255-$400/mo vs OnCrew $149/mo Pro",
+      "trialTerms": "14-day free trial",
+      "monthlyCostUsdByCalls": {
+        "calls50": 49.95,
+        "calls150": 131.2,
+        "calls300": 254.95,
+        "calls500": 399.95
+      },
+      "oncrewAdvantage": "Same or lower cost from 50 calls up, saving $82/mo at 150 calls and $251/mo at 500 calls ($149 vs $399.95) with 14 trade safety profiles & Storm Bill Cap"
+    }
+  ]
+}

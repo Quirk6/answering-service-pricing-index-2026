@@ -33,7 +33,7 @@ def oncrew_monthly_cost(minutes: float, plans: list[dict], apply_bill_cap: bool 
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="OnCrew 80-Vendor Pricing Index & Storm-Week Surge CLI")
+    parser = argparse.ArgumentParser(description="OnCrew 96-Vendor Pricing Index & Storm-Week Surge CLI")
     parser.add_argument("--minutes", type=float, default=250.0, help="Baseline monthly answered call minutes (default: 250)")
     parser.add_argument("--json-path", type=Path, default=Path(__file__).resolve().parent.parent / "data" / "pricing-index.json")
     args = parser.parse_args()

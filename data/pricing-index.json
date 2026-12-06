@@ -6,10 +6,10 @@
   "attribution": "OnCrew Answering Service Pricing Index (https://oncrew.ai/answering-service-pricing-index)",
   "sourcePageUrl": "https://oncrew.ai/answering-service-pricing-index",
   "csvUrl": "https://oncrew.ai/data/answering-service-pricing-index.csv",
-  "updatedAt": "2026-12-05",
-  "publishedCount": 58,
-  "quoteOnlyCount": 22,
-  "totalVendorCount": 80,
+  "updatedAt": "2026-12-06",
+  "publishedCount": 69,
+  "quoteOnlyCount": 27,
+  "totalVendorCount": 96,
   "oncrew": {
     "name": "OnCrew",
     "pricingUrl": "https://oncrew.ai/pricing",
@@ -45,7 +45,7 @@
       },
       {
         "key": "business",
-        "name": "Business",
+        "name": "Multi-Truck",
         "monthlyPriceUsd": 349,
         "yearlyPriceUsd": 3490,
         "includedUnits": 2500,
@@ -190,7 +190,7 @@
       "key": "patlive",
       "name": "PATLive",
       "status": "published",
-      "verifiedOn": "2026-10-16",
+      "verifiedOn": "2026-12-06",
       "sourceLabel": "patlive.com/pricing",
       "sourceUrl": "https://www.patlive.com/pricing/",
       "billingUnit": "per receptionist minute",
@@ -251,7 +251,7 @@
       "key": "ruby",
       "name": "Ruby Receptionists",
       "status": "published",
-      "verifiedOn": "2026-11-15",
+      "verifiedOn": "2026-12-06",
       "sourceLabel": "ruby.com/plans-and-pricing",
       "sourceUrl": "https://www.ruby.com/plans-and-pricing/",
       "billingUnit": "per receptionist minute",
@@ -1147,20 +1147,20 @@
         "plan": "Trillet Studio",
         "included": "1,000 minutes/mo, up to 3 clients, 3 numbers, 2,000 workflow runs",
         "price": "$99/mo",
-        "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
+        "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
       },
       "plans": [
         {
           "plan": "Trillet Studio",
           "included": "1,000 minutes/mo, up to 3 clients, 3 numbers, 2,000 workflow runs",
           "price": "$99/mo",
-          "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
+          "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
         },
         {
           "plan": "Trillet Agency",
           "included": "3,000 minutes/mo, unlimited workspaces, 10 numbers, 10,000 workflow runs",
           "price": "$299/mo",
-          "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
+          "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
         },
         {
           "plan": "Enterprise",
@@ -1169,7 +1169,7 @@
           "overage": null
         }
       ],
-      "standoutFact": "Trillet is a white-label agency voice AI platform starting at Trillet Studio ($99/mo for 1,000 minutes, up to 3 client workspaces) and Trillet Agency ($299/mo for 3,000 minutes, unlimited workspaces), with $0.12/min AI overage (+1.5\u00a2/min on Trillet numbers, $0.05/min transferred), SMS at $0.02/segment, and extra numbers at $4.99/mo."
+      "standoutFact": "Trillet is a white-label agency voice AI platform starting at Trillet Studio ($99/mo for 1,000 minutes, up to 3 client workspaces) and Trillet Agency ($299/mo for 3,000 minutes, unlimited workspaces), with $0.12/min AI overage (+1.5¢/min on Trillet numbers, $0.05/min transferred), SMS at $0.02/segment, and extra numbers at $4.99/mo."
     },
     {
       "key": "skipcalls",
@@ -2557,6 +2557,443 @@
         }
       ],
       "standoutFact": "JustCall requires a minimum of 2 paid user seats on every core phone plan (Team $29/user/mo annual or $39 monthly = $58-$78/mo minimum; Pro $49/$69 = $98-$138/mo; Pro Plus $89/$109 = $178-$218/mo) before adding its AI Voice Agent add-on. On justcall.io/pricing/, the AI Voice Agent includes 100 starter minutes and custom setup built by JustCall's team with volume discounts down to $0.15/min, printing no flat self-serve monthly AI bundle."
+    },
+    {
+      "key": "byvoice",
+      "name": "byVoice",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "byvoice.io/pricing",
+      "sourceUrl": "https://www.byvoice.io/pricing",
+      "billingUnit": "per AI agent minute plus separate LLM token metering (prices exclude VAT)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Starter",
+        "included": "150 AI minutes, 360K LLM tokens, 10 simultaneous calls (excl. VAT)",
+        "price": "$29/mo",
+        "overage": "$0.18/min + $1.17/1M in & $1.55/1M out LLM tokens"
+      },
+      "plans": [
+        {
+          "plan": "Starter",
+          "included": "150 AI minutes, 360K LLM tokens, 10 simultaneous calls (excl. VAT)",
+          "price": "$29/mo",
+          "overage": "$0.18/min + $1.17/1M in & $1.55/1M out LLM tokens"
+        },
+        {
+          "plan": "Pro",
+          "included": "700 AI minutes, 1.7M LLM tokens, 15 simultaneous calls (excl. VAT)",
+          "price": "$99/mo",
+          "overage": "$0.14/min + $1.17/1M in & $1.55/1M out LLM tokens"
+        },
+        {
+          "plan": "Business",
+          "included": "1,500 AI minutes, 3.6M LLM tokens, 20 simultaneous calls, white-label (excl. VAT)",
+          "price": "$199/mo",
+          "overage": "$0.13/min + $1.17/1M in & $1.55/1M out LLM tokens"
+        },
+        {
+          "plan": "Turnkey AI Agents",
+          "included": "Done-for-you agent logic, CRM & telephony setup",
+          "price": "Custom quote",
+          "overage": "Custom per-minute rate"
+        }
+      ],
+      "standoutFact": "byVoice publishes self-serve AI agent platform tiers at $29/mo (150 min), $99/mo (700 min), and $199/mo (1,500 min) excluding VAT, but meters two separate pools: AI agent minutes ($0.18/$0.14/$0.13 extra) AND LLM input/output tokens ($1.17 per 1M input / $1.55 per 1M output past included token caps), plus extra concurrent call charges. Done-for-you CRM and telephony setup sits behind a custom Turnkey quote."
+    },
+    {
+      "key": "beside",
+      "name": "Beside",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "beside.com/pricing",
+      "sourceUrl": "https://www.beside.com/pricing",
+      "billingUnit": "monthly credit pool (different actions cost different credit amounts; unused monthly credits expire)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Part-time",
+        "included": "5,000 credits/month (unused monthly credits do not roll over)",
+        "price": "$99/mo",
+        "overage": "$25 per 1,000 extra credits ($125 / 5,000; $250 / 10,000)"
+      },
+      "plans": [
+        {
+          "plan": "Part-time",
+          "included": "5,000 credits/month (unused monthly credits do not roll over)",
+          "price": "$99/mo",
+          "overage": "$25 per 1,000 extra credits ($125 / 5,000; $250 / 10,000)"
+        },
+        {
+          "plan": "Full-time",
+          "included": "12,500 credits/month (unused monthly credits do not roll over)",
+          "price": "$249.99/mo",
+          "overage": "$25 per 1,000 extra credits ($125 / 5,000; $250 / 10,000)"
+        }
+      ],
+      "standoutFact": "Beside prices its AI business phone agent in opaque credits rather than stated call or minute allowances: Part-time is $99/mo for 5,000 credits and Full-time is $249.99/mo for 12,500 credits, with extra packs sold at $25 per 1,000 credits. Its pricing FAQ states that different actions use different credit amounts and unused monthly credits expire at renewal without printing a fixed per-minute or per-call conversion table."
+    },
+    {
+      "key": "wakeman",
+      "name": "Wakeman",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "wakeman.ai/pricing",
+      "sourceUrl": "https://wakeman.ai/pricing",
+      "billingUnit": "per month, by included minutes (card required upfront for 14-day/500-minute trial)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Starter",
+        "included": "100 minutes/mo (~37 calls)",
+        "price": "$49/mo ($490/yr)",
+        "overage": "$0.45/min extra"
+      },
+      "plans": [
+        {
+          "plan": "Starter",
+          "included": "100 minutes/mo (~37 calls)",
+          "price": "$49/mo ($490/yr)",
+          "overage": "$0.45/min extra"
+        },
+        {
+          "plan": "Pro",
+          "included": "500 minutes/mo (~186 calls)",
+          "price": "$149/mo ($1,490/yr)",
+          "overage": "$0.35/min extra"
+        },
+        {
+          "plan": "Max",
+          "included": "1,500 minutes/mo (~559 calls)",
+          "price": "$399/mo ($3,990/yr)",
+          "overage": "$0.29/min extra"
+        }
+      ],
+      "standoutFact": "Wakeman targets plumbers, HVAC, and electricians at the same $49 and $149 price points as OnCrew, but includes significantly fewer minutes per tier. Checked December 6, 2026 on wakeman.ai/pricing: Starter is $49/mo for 100 minutes ($0.45/min extra vs OnCrew Starter 250 minutes), Pro is $149/mo for 500 minutes ($0.35/min extra vs OnCrew Pro 1,000 minutes), and Max is $399/mo for 1,500 minutes ($0.29/min extra vs OnCrew Business $349/mo for 2,500 minutes). Wakeman's 14-day (or 500-minute) free trial also requires adding a credit card at signup."
+    },
+    {
+      "key": "gabbyville",
+      "name": "Gabbyville",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "gabbyville.com/pricing",
+      "sourceUrl": "https://www.gabbyville.com/pricing/",
+      "billingUnit": "per call (live receptionists Mon-Fri 8am-8pm ET only; after-hours messages emailed)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Solo",
+        "included": "50 calls/mo",
+        "price": "$399/mo",
+        "overage": "$7/extra call"
+      },
+      "plans": [
+        {
+          "plan": "Solo",
+          "included": "50 calls/mo",
+          "price": "$399/mo",
+          "overage": "$7/extra call"
+        },
+        {
+          "plan": "Boutique",
+          "included": "100 calls/mo",
+          "price": "$749/mo",
+          "overage": "$7/extra call"
+        },
+        {
+          "plan": "Growth",
+          "included": "200 calls/mo",
+          "price": "$1,249/mo",
+          "overage": "$7/extra call"
+        },
+        {
+          "plan": "High Volume",
+          "included": "400 calls/mo",
+          "price": "$1,999/mo",
+          "overage": "$7/extra call"
+        }
+      ],
+      "standoutFact": "Gabbyville markets per-call live receptionists with no minute cap, including a Home Services vertical, starting at $399/mo for 50 calls and scaling to $1,999/mo for 400 calls ($7 per additional call, checked December 6, 2026 on gabbyville.com/pricing/). Critically for emergency contractors, Gabbyville's own pricing page states that live receptionist coverage runs Monday through Friday, 8am-8pm ET only: after-hours and weekend callers leave a message delivered by email rather than getting live 24/7 triage."
+    },
+    {
+      "key": "aircall",
+      "name": "Aircall AI Voice Agents",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "aircall.io/pricing",
+      "sourceUrl": "https://aircall.io/pricing/",
+      "billingUnit": "monthly minimum ($99/mo) + per-minute usage ($0.29/min PAYG or $250/mo 1,000-min bundle)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "AI Voice Agents (Minimum)",
+        "included": "$99/mo minimum spend",
+        "price": "$99/mo minimum",
+        "overage": "$0.29/min pay as you go"
+      },
+      "plans": [
+        {
+          "plan": "AI Voice Agents (Minimum)",
+          "included": "$99/mo minimum spend",
+          "price": "$99/mo minimum",
+          "overage": "$0.29/min pay as you go"
+        },
+        {
+          "plan": "AI Voice 1,000-min Bundle",
+          "included": "1,000 minutes/mo",
+          "price": "$250/mo",
+          "overage": "$0.29/min extra"
+        },
+        {
+          "plan": "Essentials Phone + AI",
+          "included": "50 AI min/mo + VoIP seat",
+          "price": "$30/license/mo (annual)",
+          "overage": "AI usage billed separately"
+        },
+        {
+          "plan": "Professional Phone + AI",
+          "included": "VoIP seat + analytics",
+          "price": "$50/license/mo (annual)",
+          "overage": "AI usage billed separately"
+        }
+      ],
+      "standoutFact": "Aircall sells AI Voice Agents standalone from a $99/month minimum ($0.29/min pay-as-you-go or $250/month for a 1,000-minute bundle, with a 2,500-minute subscription shown at $685/month vs $725 pay-as-you-go), alongside Essentials ($30/license/mo annual) and Professional ($50/license/mo annual) business phone seats (checked December 6, 2026 on aircall.io/pricing/). OnCrew starts at $49/mo for 250 minutes and $149/mo for 1,000 minutes with zero VoIP seat minimums and 14 built-in home-service emergency safety profiles."
+    },
+    {
+      "key": "subcall",
+      "name": "SubCall",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "subcall.io/pricing",
+      "sourceUrl": "https://subcall.io/pricing",
+      "billingUnit": "per month by included talk minutes (no free trial; 14-day money-back guarantee)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Front Office",
+        "included": "500 minutes/mo (calls under 30s and spam free)",
+        "price": "$349/mo",
+        "overage": "$20 per 60 extra minutes (extra blocks carry over)"
+      },
+      "plans": [
+        {
+          "plan": "Front Office",
+          "included": "500 minutes/mo (calls under 30s and spam free)",
+          "price": "$349/mo",
+          "overage": "$20 per 60 extra minutes (extra blocks carry over)"
+        },
+        {
+          "plan": "Front Office + Agency",
+          "included": "1,000 minutes/mo + monthly report and SEO/AEO website tuning",
+          "price": "$1,000/mo",
+          "overage": "Contact sales"
+        }
+      ],
+      "standoutFact": "SubCall targets trade contractors with a single $349/mo Front Office plan (500 minutes, extra minutes $20 per 60, calls under 30s and spam free) and a $1,000/mo Front Office + Agency tier (1,000 minutes). Checked December 6, 2026 on subcall.io/pricing: SubCall explicitly states 'No trial. 14-day money-back guarantee.' OnCrew starts at $49/mo (250 min) and delivers double SubCall's Front Office minutes at 57% less cost on Pro ($149/mo for 1,000 min), with a 14-day card-free trial and 30-day money-back guarantee."
+    },
+    {
+      "key": "hellosetter",
+      "name": "HelloSetter",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "hellosetter.com/pricing",
+      "sourceUrl": "https://www.hellosetter.com/pricing",
+      "billingUnit": "flat monthly AI Receptionist (up to 500 calls) or per-booked-appointment AI Setter tiers; setup-call gated",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "AI Receptionist (inbound only)",
+        "included": "Up to 500 calls/mo, 1 local number, 1 calendar, done-for-you setup",
+        "price": "$297/mo",
+        "overage": "Does not cut off; suggests next tier"
+      },
+      "plans": [
+        {
+          "plan": "AI Receptionist (inbound only)",
+          "included": "Up to 500 calls/mo, 1 local number, 1 calendar, done-for-you setup",
+          "price": "$297/mo",
+          "overage": "Does not cut off; suggests next tier"
+        },
+        {
+          "plan": "AI Appointment Setter Starter",
+          "included": "20 booked visits/mo, outbound follow-up up to 8 attempts (+$197/mo Receptionist add-on)",
+          "price": "$697/mo",
+          "overage": "Upgrade tier ($1,297 Growth / $2,197 Scale)"
+        },
+        {
+          "plan": "AI Appointment Setter Growth",
+          "included": "50 booked visits/mo, up to 16 attempts, 2 calendars",
+          "price": "$1,297/mo",
+          "overage": "Upgrade to Scale ($2,197/mo for 120 booked)"
+        },
+        {
+          "plan": "AI Appointment Setter Scale",
+          "included": "120 booked visits/mo, up to 3 numbers, 5 calendars",
+          "price": "$2,197/mo",
+          "overage": "Custom tier above 120 booked/mo"
+        }
+      ],
+      "standoutFact": "HelloSetter prices its inbound-only AI Receptionist at $297/mo (up to 500 calls, 1 local number, 1 calendar) and sells outbound AI Appointment Setter plans at $697, $1,297, and $2,197/mo. Checked December 6, 2026 on hellosetter.com/pricing: HelloSetter states 'Start with a 30-minute setup call... Nothing to buy on the website.' OnCrew lets contractors start self-serve in minutes with a 14-day card-free trial at $49/mo (250m) or $149/mo (1,000m, half HelloSetter's $297 price), including 2 numbers on Pro and built-in Speed-to-Lead."
+    },
+    {
+      "key": "speko",
+      "name": "Speko",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "speko.com/pricing",
+      "sourceUrl": "https://speko.com/pricing",
+      "billingUnit": "per-minute developer voice API ($0.09/min bundled STT+LLM+TTS, or +5% router fee; Public Preview with no SLA)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Speko Infra (Public Preview)",
+        "included": "Bundled STT + LLM + TTS, $5 signup credit (~45 free min)",
+        "price": "$0/mo base + $0.09/min",
+        "overage": "$0.09/min metered; no SLA during preview"
+      },
+      "plans": [
+        {
+          "plan": "Speko Infra (Public Preview)",
+          "included": "Bundled STT + LLM + TTS, $5 signup credit (~45 free min)",
+          "price": "$0/mo base + $0.09/min",
+          "overage": "$0.09/min metered; no SLA during preview"
+        },
+        {
+          "plan": "Speko Router (Public Preview)",
+          "included": "Managed routing + pre-response failover over your own voice providers",
+          "price": "+5% over provider rates",
+          "overage": "Separate STT, LLM, TTS & telephony bills; no SLA during preview"
+        },
+        {
+          "plan": "Enterprise",
+          "included": "Committed monthly minimum, deployment reviews, dedicated SLA",
+          "price": "Custom contract",
+          "overage": "Contracted per-minute rate"
+        }
+      ],
+      "standoutFact": "Speko is a developer voice-agent infrastructure platform priced at $0.09/min (STT+LLM+TTS bundled) or +5% on top of your own model spend, with $5 in free credit (~45 minutes). Checked December 6, 2026 on speko.com/pricing: both self-serve tiers are labeled 'Public preview' with 'SLA: None during preview' and require engineering API setup plus separate telephony/FSM wiring. OnCrew is a turnkey contractor receptionist from $49/mo (250m) with phone numbers, 14 trade safety profiles, live transfers, Photo Vision Triage, and native contractor FSM integrations out of the box."
+    },
+    {
+      "key": "lindy-ai",
+      "name": "Lindy AI",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "lindy.ai/pricing",
+      "sourceUrl": "https://www.lindy.ai/pricing",
+      "billingUnit": "per active user seat/month plus pooled workspace credits (from 3,000 credits/seat at $29.99; top-ups $10 per 1,000 credits)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Free Trial",
+        "included": "$50 in free credits (valid 7 days)",
+        "price": "$0",
+        "overage": "Credits expire after 7 days"
+      },
+      "plans": [
+        {
+          "plan": "Free Trial",
+          "included": "$50 in free credits (valid 7 days)",
+          "price": "$0",
+          "overage": "Credits expire after 7 days"
+        },
+        {
+          "plan": "Team (3,000 credits/seat)",
+          "included": "3,000 pooled credits per active user; Slack, inbox, calls & 3,000+ integrations",
+          "price": "$29.99/user/mo",
+          "overage": "$10 per 1,000 credit top-ups"
+        },
+        {
+          "plan": "Team (4,000-5,000 credits/seat)",
+          "included": "4,000 ($39.99) or 5,000 ($49.99) pooled credits per active user",
+          "price": "$39.99-$49.99/user/mo",
+          "overage": "$10 per 1,000 credit top-ups"
+        },
+        {
+          "plan": "Team (15,000-35,000 credits)",
+          "included": "15,000 ($99.99), 20,000 ($149.99), or 35,000 ($199.99) pooled credits",
+          "price": "$99.99-$199.99/mo",
+          "overage": "$10 per 1,000 credit top-ups"
+        },
+        {
+          "plan": "Enterprise",
+          "included": "HIPAA BAA, SSO/SCIM, audit logs, custom credit pool",
+          "price": "Custom quote",
+          "overage": "Custom"
+        }
+      ],
+      "standoutFact": "Lindy AI is a general-purpose AI workspace teammate priced per active user seat starting at $29.99/mo for 3,000 credits (scaling through $39.99/4k, $49.99/5k, $59.99/6k, $79.99/8k, $99.99/15k, $149.99/20k, $199.99/35k, and $299.99/45k; top-ups $10 per 1,000 credits; 7-day $50-credit trial). Checked December 6, 2026 on lindy.ai/pricing: phone calls share the same credit pool as email, meeting, and automation tasks, and every active user in the workspace is billed. OnCrew charges zero per-user seat fees (alert 3/5/15 team members included), bills transparent included minutes from $49/mo (250m), and ships 14 home-service safety profiles."
+    },
+    {
+      "key": "callhippo",
+      "name": "CallHippo AI Voice Agent",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "callhippo.com/pricing",
+      "sourceUrl": "https://callhippo.com/pricing/",
+      "billingUnit": "per-user AI Voice Agent license ($45/user/mo) + $0.25/min usage + telephony charges on top of phone seats",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "AI Voice Agent Add-On",
+        "included": "100 free minutes, up to 5 concurrent calls per agent",
+        "price": "$45/user/mo + $0.25/min",
+        "overage": "$0.25/min + applicable telephony charges"
+      },
+      "plans": [
+        {
+          "plan": "AI Voice Agent Add-On",
+          "included": "100 free minutes, up to 5 concurrent calls per agent",
+          "price": "$45/user/mo + $0.25/min",
+          "overage": "$0.25/min + applicable telephony charges"
+        },
+        {
+          "plan": "Phone Starter Seat (min 2 users)",
+          "included": "Cloud VoIP phone seat (required for full phone team)",
+          "price": "$19/user/mo",
+          "overage": "Minimum 2 users ($38/mo base) before AI Voice Agent"
+        },
+        {
+          "plan": "Phone Professional Seat",
+          "included": "Call recordings, Zapier/Slack/webhook integrations",
+          "price": "$30/user/mo",
+          "overage": "Per-user seat + AI Voice Agent add-on"
+        },
+        {
+          "plan": "Phone Ultimate Seat",
+          "included": "Call transcription, Smart DID routing, CRM connectors",
+          "price": "$42/user/mo",
+          "overage": "Per-user seat + AI Voice Agent add-on"
+        }
+      ],
+      "standoutFact": "CallHippo prices its AI Voice Agent at $45/user/mo with 100 free minutes and $0.25/min plus applicable telephony charges (5 concurrent calls per agent), alongside per-user cloud phone plans starting at $19/user/mo (minimum 2 users on Starter). Checked December 6, 2026 on callhippo.com/pricing: at 300 calls (~369 min), CallHippo's AI Voice Agent alone runs ~$112+/mo before phone seats and carrier fees (and ~$150+/mo with 2 Starter seats). OnCrew Starter ($49/250m) and Pro ($149/1,000m) include phone numbers, zero per-seat fees, 14 trade safety profiles, and Storm-Week Bill Caps."
+    },
+    {
+      "key": "ringly",
+      "name": "Ringly.io",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "ringly.io/pricing",
+      "sourceUrl": "https://www.ringly.io/pricing",
+      "billingUnit": "per billable phone conversation ($99/mo minimum for 50 conversations, then $1.99 per extra conversation)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Standard (up to 50 convos)",
+        "included": "50 billable phone conversations/mo; spam, hang-ups, wrong numbers & human-only requests free",
+        "price": "$99/mo minimum",
+        "overage": "$1.99 per extra billable conversation"
+      },
+      "plans": [
+        {
+          "plan": "Standard (up to 50 convos)",
+          "included": "50 billable phone conversations/mo; spam, hang-ups, wrong numbers & human-only requests free",
+          "price": "$99/mo minimum",
+          "overage": "$1.99 per extra billable conversation"
+        },
+        {
+          "plan": "200 calls/mo (~160 billable est.)",
+          "included": "Ringly's own pricing page example for 200 incoming calls",
+          "price": "$318/mo (per Ringly example)",
+          "overage": "$1.99 per extra billable conversation"
+        },
+        {
+          "plan": "1,000+ calls/mo",
+          "included": "High-volume ecommerce support accounts",
+          "price": "Custom plan",
+          "overage": "Talk to sales"
+        }
+      ],
+      "standoutFact": "Ringly.io builds Seth, an AI phone support agent designed around online stores and order lookups, priced at $99/mo minimum for 50 billable conversations and $1.99 per additional conversation (spam, hang-ups, and test calls excluded; 30-day money-back guarantee). Checked December 6, 2026 on ringly.io/pricing: 150 billable calls cost $298/mo and 300 cost $596.50/mo on Ringly. OnCrew is built for home-service trades at $49/mo (250 min, ~200 calls) and $149/mo (1,000 min, ~810 calls), saving 75%-83% at typical contractor call volumes."
     }
   ],
   "quoteOnlyVendors": [
@@ -2604,11 +3041,11 @@
       "key": "answerconnect",
       "name": "AnswerConnect",
       "status": "quote_only",
-      "verifiedOn": "2026-11-01",
+      "verifiedOn": "2026-12-06",
       "sourceLabel": "answerconnect.com/pricing",
       "sourceUrl": "https://www.answerconnect.com/pricing",
       "billingUnit": "quoted, not published on the site",
-      "standoutFact": "AnswerConnect's pricing address was a \"page not found\" error when we checked on November 1, 2026, as it was on July 29, August 13 and 15, and October 2, 2026, so there is no plan published on the site to compare against."
+      "standoutFact": "AnswerConnect's pricing address returned a \"page not found\" error and its /plans/ page gated rates behind a lead form when re-checked on December 6, 2026 (unchanged since July 29, August 15, October 2, and November 1, 2026), so there is no published plan table on the site to compare against."
     },
     {
       "key": "answernet",
@@ -2779,6 +3216,56 @@
       "sourceUrl": "https://www.probook.ai/",
       "billingUnit": "custom enterprise quote via demo (probook.ai/pricing returned HTTP 404)",
       "standoutFact": "Probook AI prints no public pricing on its website. Checked December 5, 2026: probook.ai/pricing returned HTTP 404 and probook.ai routes buyers to Book a Demo. Positioned as an enterprise AI Dispatcher for America's largest home-service brands (showcasing 170-to-220-technician, multi-location fleets; $40M raised from Sequoia & Andreessen Horowitz) that overlays enterprise dispatch boards rather than acting as a $49/mo standalone phone receptionist."
+    },
+    {
+      "key": "broccoli-ai",
+      "name": "Broccoli AI",
+      "status": "quote_only",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "broccoli.ai and broccoli.ai/pricing",
+      "sourceUrl": "https://www.broccoli.ai/",
+      "billingUnit": "quoted by sales demo; no published pricing page (broccoli.ai/pricing returns HTTP 404)",
+      "standoutFact": "Broccoli AI is a Series B enterprise AI operations platform for home services targeting $2M-$10M, $10M-$100M, and $100M+ revenue operators (covering inbound, outbound, speed-to-lead, QA coaching, and chat). Checked December 6, 2026: broccoli.ai/pricing returned HTTP 404 and the homepage routes buyers exclusively to a sales demo with no published monthly price or self-serve trial."
+    },
+    {
+      "key": "slang-ai",
+      "name": "Slang AI",
+      "status": "quote_only",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "slang.ai/pricing",
+      "sourceUrl": "https://www.slang.ai/pricing",
+      "billingUnit": "per-location restaurant quote (Core, Premium, and Enterprise each print Get a quote)",
+      "standoutFact": "Slang AI is built exclusively for restaurants and hospitality venues, not home-service contractors. Checked December 6, 2026 on slang.ai/pricing: Core, Premium, and Enterprise all print 'Get a quote' priced per restaurant location, centered on reservation management, VIP guest handling, and hospitality booking systems rather than emergency contractor safety triage or field-service dispatch workflows."
+    },
+    {
+      "key": "answering-service-care",
+      "name": "Answering Service Care",
+      "status": "quote_only",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "answeringservicecare.com/pricing",
+      "sourceUrl": "https://www.answeringservicecare.com/pricing/",
+      "billingUnit": "live operator monthly bundles and per-minute add-ons (pricing page gated by bot check on automated read)",
+      "standoutFact": "Answering Service Care is a traditional live-operator answering service whose pricing page (answeringservicecare.com/pricing/) returned an automated bot verification challenge when checked December 6, 2026, so live figures are not reproduced as primary-verified in our table. Confirm current base fee, included live-agent minutes, per-minute overage, setup fees, and bilingual surcharges directly on answeringservicecare.com/pricing/ before comparing."
+    },
+    {
+      "key": "signpost",
+      "name": "Signpost (SignpostAI)",
+      "status": "quote_only",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "signpost.com/pricing",
+      "sourceUrl": "https://www.signpost.com/pricing",
+      "billingUnit": "quote-only bundled packages (Foundation, Framework, Landmark) on 6-month agreements",
+      "standoutFact": "SignpostAI targets HVAC, plumbing, electrical, pest control, roofing, and restoration shops with three bundled marketing and call-handling tiers (Foundation, Framework, Landmark). Checked December 6, 2026 on signpost.com/pricing: zero dollar prices are published (every tier routes to 'GET PRICING' / personalized demo), and the pricing page states all packages carry a '6 Month Agreement' with zero setup fees. OnCrew publishes month-to-month plans from $49/mo with a 14-day card-free trial and cancel-anytime dashboard control."
+    },
+    {
+      "key": "servicetitan-contact-center-pro",
+      "name": "ServiceTitan Contact Center Pro",
+      "status": "quote_only",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "servicetitan.com/features/pro/contact-center",
+      "sourceUrl": "https://www.servicetitan.com/features/pro/contact-center",
+      "billingUnit": "quote-only ServiceTitan Pro add-on suite on top of per-technician ServiceTitan contract",
+      "standoutFact": "ServiceTitan Contact Center Pro is an enterprise add-on suite exclusively for ServiceTitan customers, combining multi-location call routing, AI Manager Assist (AI call summaries, sentiment analysis, Second Chance Leads), and AI Virtual Agents inside ServiceTitan. Checked December 6, 2026 on servicetitan.com/features/pro/contact-center: no public pricing is printed (demo/sales quote required on top of a core per-technician ServiceTitan contract). OnCrew provides a standalone 24/7 AI receptionist with 0-100 Call Quality Scorecards, Photo Vision Triage, and published $49/$149/$349/mo flat plans (zero per-tech fees)."
     }
   ]
 }

@@ -1,11 +1,11 @@
 vendor,status,entry_plan,included,entry_price,overage,billing_unit,verified_on,source_url
-OnCrew (Starter),published,Starter,250 minutes,$49/mo,$0.49/minute,per minute,2026-12-04,https://oncrew.ai/pricing
-OnCrew (Pro),published,Pro,"1,000 minutes",$149/mo,$0.39/minute,per minute,2026-12-04,https://oncrew.ai/pricing
-OnCrew (Business),published,Business,"2,500 minutes",$349/mo,$0.29/minute,per minute,2026-12-04,https://oncrew.ai/pricing
+OnCrew (Starter),published,Starter,250 minutes,$49/mo,$0.49/minute,per minute,2026-12-06,https://oncrew.ai/pricing
+OnCrew (Pro),published,Pro,"1,000 minutes",$149/mo,$0.39/minute,per minute,2026-12-06,https://oncrew.ai/pricing
+OnCrew (Multi-Truck),published,Multi-Truck,"2,500 minutes",$349/mo,$0.29/minute,per minute,2026-12-06,https://oncrew.ai/pricing
 VoiceNation,published,"People Answering, 50 minutes",50 minutes,$165/mo,$2.85 per extra minute,per minute (People Answering) or per call (AI Answering),2026-11-01,https://www.voicenation.com/pricing/
 Posh,published,Chic,0 minutes,$65.00/mo,$2.30 per minute,per receptionist minute,2026-10-02,https://posh.com/pricing/
-PATLive,published,Pay as you go,0 minutes,$49/mo,$2.99 per minute,per receptionist minute,2026-10-16,https://www.patlive.com/pricing/
-Ruby Receptionists,published,50 minutes,50 minutes,$250/mo,Not shown,per receptionist minute,2026-11-15,https://www.ruby.com/plans-and-pricing/
+PATLive,published,Pay as you go,0 minutes,$49/mo,$2.99 per minute,per receptionist minute,2026-12-06,https://www.patlive.com/pricing/
+Ruby Receptionists,published,50 minutes,50 minutes,$250/mo,Not shown,per receptionist minute,2026-12-06,https://www.ruby.com/plans-and-pricing/
 Smith.ai,published,Starter,30 calls,$300/mo,$11.50 per call over 30,per call,2026-12-04,https://smith.ai/pricing
 Rosie,published,Professional,250 minutes,$49/mo,Past 250 minutes you move up to Scale ($149/mo),"per month, by included minutes",2026-12-01,https://heyrosie.com/pricing
 Dialzara,published,Business Lite,60 minutes,$29/mo,$0.48 per minute,per minute of talk time,2026-11-15,https://dialzara.com/pricing
@@ -56,11 +56,22 @@ RingReady,published,Professional,"Unlimited calls & minutes (Fair Use Policy), S
 CallBird AI,published,Starter,"Up to 200 calls/month, KB, custom voice, routing, live transfer + fallback, spam filter & mobile app",$99/mo,Not published,per month by call count (Starter capped at 200 calls; Growth unlimited calls),2026-12-05,https://callbirdai.com/
 CloudTalk AI Voice Agents,published,AI Receptionist 200,200 minutes/mo (first 50 min free; +11% US/Canada cost recovery fee),$99/mo,Prepaid credit overage (stops answering if empty),per month AI minute bundle plus 11% US/Canada Cost Recovery Fee; prepaid credit overages (stops answering if empty),2026-12-05,https://www.cloudtalk.io/pricing/
 JustCall AI Voice Agent,published,Team (min 2 licenses),"2 required VoIP user seats ($29/user annual, $39/user monthly) before AI add-on",$58-$78/mo base (2 seats),AI Voice Agent billed separately as add-on,mandatory 2-seat base phone system ($58-$218/mo min) plus sales-quoted AI Voice Agent add-on,2026-12-05,https://justcall.io/pricing/
+byVoice,published,Starter,"150 AI minutes, 360K LLM tokens, 10 simultaneous calls (excl. VAT)",$29/mo,$0.18/min + $1.17/1M in & $1.55/1M out LLM tokens,per AI agent minute plus separate LLM token metering (prices exclude VAT),2026-12-06,https://www.byvoice.io/pricing
+Beside,published,Part-time,"5,000 credits/month (unused monthly credits do not roll over)",$99/mo,"$25 per 1,000 extra credits ($125 / 5,000; $250 / 10,000)",monthly credit pool (different actions cost different credit amounts; unused monthly credits expire),2026-12-06,https://www.beside.com/pricing
+Wakeman,published,Starter,100 minutes/mo (~37 calls),$49/mo ($490/yr),$0.45/min extra,"per month, by included minutes (card required upfront for 14-day/500-minute trial)",2026-12-06,https://wakeman.ai/pricing
+Gabbyville,published,Solo,50 calls/mo,$399/mo,$7/extra call,per call (live receptionists Mon-Fri 8am-8pm ET only; after-hours messages emailed),2026-12-06,https://www.gabbyville.com/pricing/
+Aircall AI Voice Agents,published,AI Voice Agents (Minimum),$99/mo minimum spend,$99/mo minimum,$0.29/min pay as you go,"monthly minimum ($99/mo) + per-minute usage ($0.29/min PAYG or $250/mo 1,000-min bundle)",2026-12-06,https://aircall.io/pricing/
+SubCall,published,Front Office,500 minutes/mo (calls under 30s and spam free),$349/mo,$20 per 60 extra minutes (extra blocks carry over),per month by included talk minutes (no free trial; 14-day money-back guarantee),2026-12-06,https://subcall.io/pricing
+HelloSetter,published,AI Receptionist (inbound only),"Up to 500 calls/mo, 1 local number, 1 calendar, done-for-you setup",$297/mo,Does not cut off; suggests next tier,flat monthly AI Receptionist (up to 500 calls) or per-booked-appointment AI Setter tiers; setup-call gated,2026-12-06,https://www.hellosetter.com/pricing
+Speko,published,Speko Infra (Public Preview),"Bundled STT + LLM + TTS, $5 signup credit (~45 free min)",$0/mo base + $0.09/min,$0.09/min metered; no SLA during preview,"per-minute developer voice API ($0.09/min bundled STT+LLM+TTS, or +5% router fee; Public Preview with no SLA)",2026-12-06,https://speko.com/pricing
+Lindy AI,published,Free Trial,$50 in free credits (valid 7 days),$0,Credits expire after 7 days,"per active user seat/month plus pooled workspace credits (from 3,000 credits/seat at $29.99; top-ups $10 per 1,000 credits)",2026-12-06,https://www.lindy.ai/pricing
+CallHippo AI Voice Agent,published,AI Voice Agent Add-On,"100 free minutes, up to 5 concurrent calls per agent",$45/user/mo + $0.25/min,$0.25/min + applicable telephony charges,per-user AI Voice Agent license ($45/user/mo) + $0.25/min usage + telephony charges on top of phone seats,2026-12-06,https://callhippo.com/pricing/
+Ringly.io,published,Standard (up to 50 convos),"50 billable phone conversations/mo; spam, hang-ups, wrong numbers & human-only requests free",$99/mo minimum,$1.99 per extra billable conversation,"per billable phone conversation ($99/mo minimum for 50 conversations, then $1.99 per extra conversation)",2026-12-06,https://www.ringly.io/pricing
 Nexa,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published (100 / 300 / 500 voice-minute tiers)",2026-12-04,https://www.nexa.com/pricing
 LeadTruffle,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published",2026-12-04,https://www.leadtruffle.co/pricing
 Answering365,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published",2026-10-02,https://www.answering365.com/pricing/
 Numa,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published",2026-12-05,https://www.numa.com/pricing
-AnswerConnect,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published on the site",2026-11-01,https://www.answerconnect.com/pricing
+AnswerConnect,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published on the site",2026-12-06,https://www.answerconnect.com/pricing
 AnswerNet,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published",2026-10-02,https://www.answernet.com/pricing/
 Answer1,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published",2026-07-29,https://www.answer1.com/pricing/
 AnswerForce,quote_only,Quote only,Not published,Quote only,Not published,"quoted, not published",2026-12-04,https://www.answerforce.com/pricing
@@ -78,3 +89,8 @@ Sophiie AI,quote_only,Quote only,Not published,Quote only,Not published,quoted /
 CHIIRP,quote_only,Quote only,Not published,Quote only,Not published,password-gated / demo-quoted (no public pricing published),2026-12-05,https://chiirp.com/pricing
 Revin AI,quote_only,Quote only,Not published,Quote only,Not published,custom enterprise quote via Book a Demo (no public pricing published),2026-12-05,https://revin.ai/
 Probook AI,quote_only,Quote only,Not published,Quote only,Not published,custom enterprise quote via demo (probook.ai/pricing returned HTTP 404),2026-12-05,https://www.probook.ai/
+Broccoli AI,quote_only,Quote only,Not published,Quote only,Not published,quoted by sales demo; no published pricing page (broccoli.ai/pricing returns HTTP 404),2026-12-06,https://www.broccoli.ai/
+Slang AI,quote_only,Quote only,Not published,Quote only,Not published,"per-location restaurant quote (Core, Premium, and Enterprise each print Get a quote)",2026-12-06,https://www.slang.ai/pricing
+Answering Service Care,quote_only,Quote only,Not published,Quote only,Not published,live operator monthly bundles and per-minute add-ons (pricing page gated by bot check on automated read),2026-12-06,https://www.answeringservicecare.com/pricing/
+Signpost (SignpostAI),quote_only,Quote only,Not published,Quote only,Not published,"quote-only bundled packages (Foundation, Framework, Landmark) on 6-month agreements",2026-12-06,https://www.signpost.com/pricing
+ServiceTitan Contact Center Pro,quote_only,Quote only,Not published,Quote only,Not published,quote-only ServiceTitan Pro add-on suite on top of per-technician ServiceTitan contract,2026-12-06,https://www.servicetitan.com/features/pro/contact-center
