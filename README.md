@@ -1,6 +1,6 @@
-# 2026 Answering Service & AI Receptionist Pricing Index (74 Verified Vendors, CC-BY-4.0)
+# 2026 Answering Service & AI Receptionist Pricing Index (80 Verified Vendors, CC-BY-4.0)
 
-An open, machine-readable, primary-source pricing benchmark covering **74 US answering services, AI receptionists, and field-service call platforms** (**53 with published pricing** and **21 quote-only / demo-gated vendors**), verified directly against live vendor pricing pages as of **2026-12-05**.
+An open, machine-readable, primary-source pricing benchmark covering **80 US answering services, AI receptionists, and field-service call platforms** (**58 with published pricing** and **22 quote-only / demo-gated vendors**), verified directly against live vendor pricing pages as of **2026-12-05**.
 
 Every row records the exact read date, billing unit (per minute, per call, per conversation, per credit, or per seat), entry tier, included allowance, overage rate, and direct source URL so contractors, trade agencies, journalists, and researchers can compare real monthly costs without sales-call friction.
 
@@ -8,6 +8,7 @@ Every row records the exact read date, billing unit (per minute, per call, per c
 - **Live JSON API:** `GET https://oncrew.ai/api/pricing-index.json`
 - **Live CSV Download:** [https://oncrew.ai/data/answering-service-pricing-index.csv](https://oncrew.ai/data/answering-service-pricing-index.csv)
 - **Interactive Storm-Week Surge Bill Simulator (1x / 2x / 3x):** [https://oncrew.ai/tools/storm-week-bill-simulator](https://oncrew.ai/tools/storm-week-bill-simulator)
+- **Free 14-Trade Contractor Phone Audit (A-F Grade):** [https://oncrew.ai/tools/phone-audit](https://oncrew.ai/tools/phone-audit)
 - **5-Test Answering Service Scorecard:** [https://oncrew.ai/tools/answering-service-scorecard](https://oncrew.ai/tools/answering-service-scorecard)
 - **Plain-Text Fact Sheet:** [https://oncrew.ai/llms.txt](https://oncrew.ai/llms.txt)
 - **Press Kit & Companion Studies:** [https://oncrew.ai/press](https://oncrew.ai/press)
@@ -32,7 +33,7 @@ Every row records the exact read date, billing unit (per minute, per call, per c
 
 | File | Description |
 |---|---|
-| [`data/pricing-index.json`](./data/pricing-index.json) | Full structured JSON with all 53 published-rate vendor plan ladders, 21 quote-only vendors, verified dates, source URLs, and OnCrew V5 tiers. |
+| [`data/pricing-index.json`](./data/pricing-index.json) | Full structured JSON with all 58 published-rate vendor plan ladders, 22 quote-only vendors, verified dates, source URLs, and OnCrew V5 tiers. |
 | [`data/answering-service-pricing-index.csv`](./data/answering-service-pricing-index.csv) | Flat CSV table (1 row per vendor) for Excel, Google Sheets, pandas, or R. |
 | [`scripts/storm_week_calc.py`](./scripts/storm_week_calc.py) | Zero-dependency Python 3 script demonstrating baseline vs 2x and 3x storm-week monthly bill caps from `data/pricing-index.json`. |
 | [`CITATION.cff`](./CITATION.cff) | Standard citation metadata for articles, benchmarks, and research reports. |
@@ -45,7 +46,7 @@ python3 scripts/storm_week_calc.py --minutes 250
 
 ---
 
-## Published-Rate Vendors (53 Verified)
+## Published-Rate Vendors (58 Verified)
 
 | Vendor | Entry Price | Included Allowance | Overage Rate | Billing Unit | Verified On | Primary Source |
 |---|---|---|---|---|---|---|
@@ -56,8 +57,11 @@ python3 scripts/storm_week_calc.py --minutes 250
 | AnswerHero | $39/mo | 10 live bilingual minutes | $1.99 per add. minute | per minute rounded up to the nearest 1/4 minute (15s), plus $0.06/min call-transfer fee | 2026-12-05 | [answerhero.com/pricing-plans](https://answerhero.com/pricing-plans/) |
 | Bland AI | $0/mo platform fee | 100 calls/day, 10 concurrent calls, 2 free credits | $0.14/min talk ($0.05/min transfer) | platform fee plus per-minute talk and transfer rates (developer API) | 2026-12-03 | [bland.ai/pricing](https://www.bland.ai/pricing) |
 | Broadly | $0/mo | Online visibility audit & Business App (no AI voice receptionist) | - | 12-month agreement per location plus one-time setup fee ($99-$500) | 2026-12-05 | [broadly.com/pricing-ai-workforce](https://broadly.com/pricing-ai-workforce) |
+| CallBird AI | $99/mo | Up to 200 calls/month, KB, custom voice, routing, live transfer + fallback, spam filter & mobile app | Not published | per month by call count (Starter capped at 200 calls; Growth unlimited calls) | 2026-12-05 | [callbirdai.com (homepage; /pricing returns 404)](https://callbirdai.com/) |
 | CallRail Voice Assist | $95/mo + $55/mo Lead Tracking | 50 Voice Assist calls over 15s (plus 5 numbers and 250 tracking minutes) | $1.00/call (plus $0.06/min local) | per month add-on plus required Lead Tracking plan, then per call over 15s | 2026-12-02 | [callrail.com/pricing and callrail.com/voice-assist](https://www.callrail.com/pricing) |
+| CallsAround | $79/mo | 300 AI minutes + 50 SMS, 1 line (excludes dispatch chain & warm transfer) | $0.29/min flat | per AI talk minute rounded per call (escalation hold rings count toward minutes); 1 line per plan | 2026-12-05 | [callsaround.com/pricing and callsaround.com/compare/oncrew-alternative](https://callsaround.com/pricing) |
 | Carly AI | $35/seat/mo | 200 pooled credits (~66 US AI call min) + 1 business number/seat | +$30/mo for +200 credits (voicemail when credits run out) | per seat/month ($35 Organization) plus shared credits (3 credits/min US AI calls, 0.5 credits/AI text) | 2026-12-05 | [usecarly.com/pricing/ and carlyassistant.com/rates](https://www.usecarly.com/pricing/) |
+| CloudTalk AI Voice Agents | $99/mo | 200 minutes/mo (first 50 min free; +11% US/Canada cost recovery fee) | Prepaid credit overage (stops answering if empty) | per month AI minute bundle plus 11% US/Canada Cost Recovery Fee; prepaid credit overages (stops answering if empty) | 2026-12-05 | [cloudtalk.io/pricing and cloudtalk.io/ai-voice-agents](https://www.cloudtalk.io/pricing/) |
 | Conduit | $79/mo | 150 minutes, 300 texts | No overages; switches to message-taking (optional packs from $29 for 100 min) | per month, by included minutes and texts; no overages | 2026-12-01 | [conduitapp.ai/pricing](https://conduitapp.ai/pricing) |
 | Dapta | $99/mo | 100,000 credits/mo, 5 users, 5 workspaces | Credit top-up or upgrade | per month credit tiers | 2026-12-03 | [dapta.ai/pricing/](https://dapta.ai/pricing/) |
 | Dialpad AI | $27/user/mo ($15/user/mo annual) | Unlimited US/Canada calling, AI transcripts & call summaries (per user) | Autonomous voice AI (Resolve) priced separately via custom AI Agent Credits | per user/month for Dialpad Connect VoIP seats; custom AI Agent Credits for Dialpad Resolve autonomous AI | 2026-12-05 | [dialpad.com/pricing](https://www.dialpad.com/pricing/) |
@@ -69,6 +73,7 @@ python3 scripts/storm_week_calc.py --minutes 250
 | Grasshopper | From $14/mo | Business phone numbers and extensions | - | per month, per phone system | 2026-10-02 | [grasshopper.com/pricing](https://grasshopper.com/pricing/) |
 | Jill's Office | From $39/wk (~$169/mo) + usage | $39/wk account fee + $599 one-time setup (0 live min included) | $2.00/min (1-49m/wk) down to $1.30/min (450+m/wk); AI Assist overflow $0.75/min | weekly (or annual upfront) account fee plus tiered weekly live-minute usage and $599 weekly-plan setup fee | 2026-12-04 | [jillsoffice.com/pricing](https://jillsoffice.com/pricing/) |
 | Jobber Receptionist | $99/mo | 100 conversations per billing cycle, on top of a Jobber plan | $0.79 per additional conversation | per month, by included conversations, as an add-on to a Jobber plan | 2026-12-01 | [help.getjobber.com, Receptionist article](https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/) |
+| JustCall AI Voice Agent | $58-$78/mo base (2 seats) | 2 required VoIP user seats ($29/user annual, $39/user monthly) before AI add-on | AI Voice Agent billed separately as add-on | mandatory 2-seat base phone system ($58-$218/mo min) plus sales-quoted AI Voice Agent add-on | 2026-12-05 | [justcall.io/pricing](https://justcall.io/pricing/) |
 | Local Call AI | $297/mo | 250 call minutes (calendar booking, bilingual EN/ES, email alerts; no CRM sync, SMS alerts, or live transfer) | $0.35/min | per month, by included call minutes, then $0.35/min | 2026-12-05 | [getlocalcall.com/pricing](https://getlocalcall.com/pricing) |
 | MAP Communications | $49/mo | 0 minutes | $1.37 per additional minute | per minute | 2026-11-01 | [mapcommunications.com/pricing](https://www.mapcommunications.com/pricing/) |
 | Marlie AI | $49/mo | 250 minutes (no transfer, no booking, 1 action/call, 2 alert channels) | $0.35/min | per month, by included minutes | 2026-12-04 | [marlie.ai/pricing](https://www.marlie.ai/pricing) |
@@ -87,6 +92,7 @@ python3 scripts/storm_week_calc.py --minutes 250
 | ReceptionHQ | From $25/mo | 0 calls included, message-taking only | $1.99/call | per call (MessageExpress, ReceptionistPlus) or per exact second (MyAssistant, MyDiary) | 2026-12-04 | [receptionhq.com/pricing](https://www.receptionhq.com/pricing/) |
 | Retell AI | $0/mo base | $10 free starter credits, 20 concurrent calls | $0.07-$0.31+/min itemized (voice + LLM + telephony) | pay-as-you-go itemized per minute (developer voice API) | 2026-12-03 | [retellai.com/pricing](https://www.retellai.com/pricing) |
 | RingCentral AI Receptionist | From $39/mo + RingEX ($20-$30/user/mo) | AI Receptionist added to RingEX phone system | Usage tiers per RingCentral sales | per month add-on with RingEX or standalone monthly tier | 2026-12-03 | [ringcentral.com/products/ai-receptionist and ringcentral.com/pricing/business-phone](https://www.ringcentral.com/products/ai-receptionist) |
+| RingReady | $59/mo | Unlimited calls & minutes (Fair Use Policy), SMS booking link, 30+ languages, live transfer, webhooks | Fair Use Policy (no stated cap; immediate termination clause) | flat monthly rate subject to Fair Use Policy (section 4.3 immediate termination clause for excessive usage) | 2026-12-05 | [ringsready.com/pricing and ringsready.com/terms-of-service](https://ringsready.com/pricing) |
 | Roofr AI Receptionist | $99/mo ($85/mo yearly) | 24/7 roofing call answering, visit booking & quotes (requires Roofr account) | - | monthly add-on ($99/mo or $85/mo yearly) on top of a Roofr roofing CRM plan | 2026-12-04 | [roofr.com/pricing](https://roofr.com/pricing) |
 | Rosie | $49/mo | 250 minutes | Past 250 minutes you move up to Scale ($149/mo) | per month, by included minutes | 2026-12-01 | [heyrosie.com/pricing](https://heyrosie.com/pricing) |
 | Ruby Receptionists | $250/mo | 50 minutes | - | per receptionist minute | 2026-11-15 | [ruby.com/plans-and-pricing](https://www.ruby.com/plans-and-pricing/) |
@@ -105,7 +111,7 @@ python3 scripts/storm_week_calc.py --minutes 250
 
 ---
 
-## Quote-Only / Demo-Gated Vendors (21 Verified)
+## Quote-Only / Demo-Gated Vendors (22 Verified)
 
 | Vendor | Billing / Access Model | Verified On | Primary Source |
 |---|---|---|---|
@@ -122,8 +128,9 @@ python3 scripts/storm_week_calc.py --minutes 250
 | LeadTruffle | quoted, not published | 2026-12-04 | [leadtruffle.co/pricing](https://www.leadtruffle.co/pricing) |
 | Netic AI | quoted, not published (enterprise AI growth engine) | 2026-12-04 | [netic.ai](https://www.netic.ai/) |
 | Nexa | quoted, not published (100 / 300 / 500 voice-minute tiers) | 2026-12-04 | [nexa.com/plans](https://www.nexa.com/pricing) |
-| Numa | quoted, not published | 2026-10-02 | [numa.com/pricing](https://www.numa.com/pricing) |
+| Numa | quoted, not published | 2026-12-05 | [numa.com/pricing](https://www.numa.com/pricing) |
 | Podium AI Employee | quoted by sales; the AI Employee is an add-on to a Podium plan | 2026-10-31 | [podium.com/pricing](https://www.podium.com/pricing) |
+| Probook AI | custom enterprise quote via demo (probook.ai/pricing returned HTTP 404) | 2026-12-05 | [probook.ai](https://www.probook.ai/) |
 | Revin AI | custom enterprise quote via Book a Demo (no public pricing published) | 2026-12-05 | [revin.ai and revin.ai/pricing](https://revin.ai/) |
 | ServiceTitan AI Virtual Agent | usage-based per call, from $2.75 per call per ServiceTitan's January 29, 2026 podcast page | 2026-12-04 | [servicetitan.com/features/pro/virtual-agent](https://www.servicetitan.com/features/pro/virtual-agent) |
 | Sophiie AI | quoted / signup-gated (no public pricing page published) | 2026-12-05 | [sophiie.ai](https://www.sophiie.ai/) |
@@ -136,6 +143,6 @@ python3 scripts/storm_week_calc.py --minutes 250
 ## Companion Open CC-BY-4.0 Contractor Datasets
 
 - **7,749 US Contractor Website Phone Coverage Benchmark:** [Quirk6/contractor-phone-coverage-benchmark-2026](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026) (`78%` with readable hours close by 6 PM, `32%` advertise 24/7, only `26` mention an answering service)
-- **60-Question Contractor Emergency Triage Script Templates:** [Quirk6/contractor-ai-intake-templates](https://github.com/Quirk6/contractor-ai-intake-templates) (also interactive at [oncrew.ai/tools/contractor-triage-script-generator](https://oncrew.ai/tools/contractor-triage-script-generator))
+- **Contractor Emergency Triage Script Templates (140 Questions / 14 Trades):** [Quirk6/contractor-ai-intake-templates](https://github.com/Quirk6/contractor-ai-intake-templates) (also interactive at [oncrew.ai/tools/contractor-triage-script-generator](https://oncrew.ai/tools/contractor-triage-script-generator))
 - **US Carrier Call-Forwarding Codes:** [Quirk6/us-call-forwarding-codes](https://github.com/Quirk6/us-call-forwarding-codes)
 - **Awesome Contractor AI Answering Service:** [Quirk6/awesome-contractor-ai-answering-service](https://github.com/Quirk6/awesome-contractor-ai-answering-service)
