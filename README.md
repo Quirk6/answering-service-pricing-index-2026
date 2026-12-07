@@ -1,6 +1,6 @@
-# 2026 Answering Service & AI Receptionist Pricing Index (96 Verified Vendors, CC-BY-4.0)
+# 2026 Answering Service & AI Receptionist Pricing Index (97 Verified Vendors, CC-BY-4.0)
 
-An open, machine-readable, primary-source pricing benchmark covering **96 US answering services, AI receptionists, and field-service call platforms** (**69 with published pricing** and **27 quote-only / demo-gated vendors**), verified directly against live vendor pricing pages as of **2026-12-06**.
+An open, machine-readable, primary-source pricing benchmark covering **97 US answering services, AI receptionists, and field-service call platforms** (**70 with published pricing** and **27 quote-only / demo-gated vendors**), verified directly against live vendor pricing pages as of **2026-12-06**.
 
 Every row records the exact read date, billing unit (per minute, per call, per conversation, per credit, or per seat), entry tier, included allowance, overage rate, and direct source URL so contractors, trade agencies, journalists, and researchers can compare real monthly costs without sales-call friction.
 
@@ -34,7 +34,7 @@ Every row records the exact read date, billing unit (per minute, per call, per c
 
 | File | Description |
 |---|---|
-| [`data/pricing-index.json`](./data/pricing-index.json) | Full structured JSON with all 69 published-rate vendor plan ladders, 27 quote-only vendors, verified dates, source URLs, and OnCrew V5 tiers. |
+| [`data/pricing-index.json`](./data/pricing-index.json) | Full structured JSON with all 70 published-rate vendor plan ladders, 27 quote-only vendors, verified dates, source URLs, and OnCrew V5 tiers. |
 | [`data/answering-service-pricing-index.csv`](./data/answering-service-pricing-index.csv) | Flat CSV table (1 row per vendor) for Excel, Google Sheets, pandas, or R. |
 | [`data/benchmarks-2026.json`](./data/benchmarks-2026.json) | Structured 2026 competitive benchmarks & call-volume cost curves synced with `oncrew.ai/benchmarks-2026.json` (`Business: ~2,000 calls/mo at 1.23-min avg`). |
 | [`scripts/storm_week_calc.py`](./scripts/storm_week_calc.py) | Zero-dependency Python 3 script demonstrating baseline vs 2x and 3x storm-week monthly bill caps from `data/pricing-index.json`. |
@@ -48,7 +48,7 @@ python3 scripts/storm_week_calc.py --minutes 250
 
 ---
 
-## Published-Rate Vendors (69 Verified)
+## Published-Rate Vendors (70 Verified)
 
 | Vendor | Entry Price | Included Allowance | Overage Rate | Billing Unit | Verified On | Primary Source |
 |---|---|---|---|---|---|---|
@@ -81,6 +81,7 @@ python3 scripts/storm_week_calc.py --minutes 250
 | HelloSetter | $297/mo | Up to 500 calls/mo, 1 local number, 1 calendar, done-for-you setup | Does not cut off; suggests next tier | flat monthly AI Receptionist (up to 500 calls) or per-booked-appointment AI Setter tiers; setup-call gated | 2026-12-06 | [hellosetter.com/pricing](https://www.hellosetter.com/pricing) |
 | Jill's Office | From $39/wk (~$169/mo) + usage | $39/wk account fee + $599 one-time setup (0 live min included) | $2.00/min (1-49m/wk) down to $1.30/min (450+m/wk); AI Assist overflow $0.75/min | weekly (or annual upfront) account fee plus tiered weekly live-minute usage and $599 weekly-plan setup fee | 2026-12-04 | [jillsoffice.com/pricing](https://jillsoffice.com/pricing/) |
 | Jobber Receptionist | $99/mo | 100 conversations per billing cycle, on top of a Jobber plan | $0.79 per additional conversation | per month, by included conversations, as an add-on to a Jobber plan | 2026-12-01 | [help.getjobber.com, Receptionist article](https://help.getjobber.com/en/articles/receptionistpowered-by-jobber-ai/) |
+| Jodie AI | $49/mo | Unlimited minutes, AI phone answering, email notifications, smart questions, AI training (no bookings, transfers, team members, webhooks, or integrations) | Upgrade to $99/mo Professional for transfers, bookings & integrations | tiered monthly subscription with unlimited minutes; Basic ($49/mo) excludes bookings, transfers, team members & webhooks (requires $99/mo Professional) | 2026-12-06 | [heyjodie.com/en-us/pricing](https://heyjodie.com/en-us/pricing/) |
 | JustCall AI Voice Agent | $58-$78/mo base (2 seats) | 2 required VoIP user seats ($29/user annual, $39/user monthly) before AI add-on | AI Voice Agent billed separately as add-on | mandatory 2-seat base phone system ($58-$218/mo min) plus sales-quoted AI Voice Agent add-on | 2026-12-05 | [justcall.io/pricing](https://justcall.io/pricing/) |
 | Lindy AI | $0 trial / $29.99/user/mo | $50 in free credits (valid 7 days); paid: 3,000 pooled credits per active user; Slack, inbox, calls & 3,000+ integrations | Credits expire after 7 days | per active user seat/month plus pooled workspace credits (from 3,000 credits/seat at $29.99; top-ups $10 per 1,000 credits) | 2026-12-06 | [lindy.ai/pricing](https://www.lindy.ai/pricing) |
 | Local Call AI | $297/mo | 250 call minutes (calendar booking, bilingual EN/ES, email alerts; no CRM sync, SMS alerts, or live transfer) | $0.35/min | per month, by included call minutes, then $0.35/min | 2026-12-05 | [getlocalcall.com/pricing](https://getlocalcall.com/pricing) |

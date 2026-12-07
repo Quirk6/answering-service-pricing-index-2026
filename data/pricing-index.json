@@ -7,9 +7,9 @@
   "sourcePageUrl": "https://oncrew.ai/answering-service-pricing-index",
   "csvUrl": "https://oncrew.ai/data/answering-service-pricing-index.csv",
   "updatedAt": "2026-12-06",
-  "publishedCount": 69,
+  "publishedCount": 70,
   "quoteOnlyCount": 27,
-  "totalVendorCount": 96,
+  "totalVendorCount": 97,
   "oncrew": {
     "name": "OnCrew",
     "pricingUrl": "https://oncrew.ai/pricing",
@@ -1147,20 +1147,20 @@
         "plan": "Trillet Studio",
         "included": "1,000 minutes/mo, up to 3 clients, 3 numbers, 2,000 workflow runs",
         "price": "$99/mo",
-        "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
+        "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
       },
       "plans": [
         {
           "plan": "Trillet Studio",
           "included": "1,000 minutes/mo, up to 3 clients, 3 numbers, 2,000 workflow runs",
           "price": "$99/mo",
-          "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
+          "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
         },
         {
           "plan": "Trillet Agency",
           "included": "3,000 minutes/mo, unlimited workspaces, 10 numbers, 10,000 workflow runs",
           "price": "$299/mo",
-          "overage": "$0.12/min AI (+1.5\u00a2/min on Trillet numbers; $0.05/min transferred)"
+          "overage": "$0.12/min AI (+1.5¢/min on Trillet numbers; $0.05/min transferred)"
         },
         {
           "plan": "Enterprise",
@@ -1169,7 +1169,7 @@
           "overage": null
         }
       ],
-      "standoutFact": "Trillet is a white-label agency voice AI platform starting at Trillet Studio ($99/mo for 1,000 minutes, up to 3 client workspaces) and Trillet Agency ($299/mo for 3,000 minutes, unlimited workspaces), with $0.12/min AI overage (+1.5\u00a2/min on Trillet numbers, $0.05/min transferred), SMS at $0.02/segment, and extra numbers at $4.99/mo."
+      "standoutFact": "Trillet is a white-label agency voice AI platform starting at Trillet Studio ($99/mo for 1,000 minutes, up to 3 client workspaces) and Trillet Agency ($299/mo for 3,000 minutes, unlimited workspaces), with $0.12/min AI overage (+1.5¢/min on Trillet numbers, $0.05/min transferred), SMS at $0.02/segment, and extra numbers at $4.99/mo."
     },
     {
       "key": "skipcalls",
@@ -2994,6 +2994,49 @@
         }
       ],
       "standoutFact": "Ringly.io builds Seth, an AI phone support agent designed around online stores and order lookups, priced at $99/mo minimum for 50 billable conversations and $1.99 per additional conversation (spam, hang-ups, and test calls excluded; 30-day money-back guarantee). Checked December 6, 2026 on ringly.io/pricing: 150 billable calls cost $298/mo and 300 cost $596.50/mo on Ringly. OnCrew is built for home-service trades at $49/mo (250 min, ~200 calls) and $149/mo (1,000 min, ~810 calls), saving 75%-83% at typical contractor call volumes."
+    },
+    {
+      "key": "jodie-ai",
+      "name": "Jodie AI",
+      "status": "published",
+      "verifiedOn": "2026-12-06",
+      "sourceLabel": "heyjodie.com/en-us/pricing",
+      "sourceUrl": "https://heyjodie.com/en-us/pricing/",
+      "billingUnit": "tiered monthly subscription with unlimited minutes; Basic ($49/mo) excludes bookings, transfers, team members & webhooks (requires $99/mo Professional)",
+      "figuresWithheld": false,
+      "entryPlan": {
+        "plan": "Basic",
+        "included": "Unlimited minutes, AI phone answering, email notifications, smart questions, AI training (no bookings, transfers, team members, webhooks, or integrations)",
+        "price": "$49/mo",
+        "overage": "Upgrade to $99/mo Professional for transfers, bookings & integrations"
+      },
+      "plans": [
+        {
+          "plan": "Basic",
+          "included": "Unlimited minutes, AI phone answering, email notifications, smart questions, AI training (no bookings, transfers, team members, webhooks, or integrations)",
+          "price": "$49/mo",
+          "overage": "Upgrade to $99/mo Professional for transfers, bookings & integrations"
+        },
+        {
+          "plan": "Professional (Most Popular)",
+          "included": "Unlimited minutes plus appointment bookings, call transfers, team members, webhooks & 150+ app integrations",
+          "price": "$99/mo",
+          "overage": "2 months free on annual billing; no WhatsApp/email AI"
+        },
+        {
+          "plan": "Premium",
+          "included": "Everything in Professional plus AI WhatsApp & email answering and priority support",
+          "price": "$199/mo",
+          "overage": "2 months free on annual billing"
+        },
+        {
+          "plan": "Enterprise",
+          "included": "Everything in Premium plus full API access, bespoke connectors, dedicated account manager & volume discounts",
+          "price": "From $500/mo",
+          "overage": "Custom"
+        }
+      ],
+      "standoutFact": "Jodie AI (Jodie AI Limited, London) prices Basic at $49/mo, Professional at $99/mo, Premium at $199/mo, and Enterprise from $500/mo with a 7-day card-free trial and unlimited minutes. Checked December 6, 2026 on heyjodie.com/en-us/pricing: Basic ($49/mo) excludes appointment bookings, call transfers, team members, webhooks, and 150+ app integrations, requiring $99/mo Professional for contractor dispatch basics. OnCrew Starter ($49/mo, 250 min) includes transfers, calendar booking, 3 team members, webhooks, 14 trade safety profiles, Photo Vision Triage, and a 14-day card-free trial."
     }
   ],
   "quoteOnlyVendors": [
