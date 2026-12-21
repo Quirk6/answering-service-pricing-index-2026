@@ -7,6 +7,8 @@ Every row records the exact read date, billing unit (per minute, per call, per c
 - **Interactive Live Pricing Index:** [https://oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)
 - **Live JSON API:** `GET https://oncrew.ai/api/pricing-index.json`
 - **Live CSV Download:** [https://oncrew.ai/data/answering-service-pricing-index.csv](https://oncrew.ai/data/answering-service-pricing-index.csv)
+- **2026 Answering Service Pricing & Hidden-Fee Report:** [https://oncrew.ai/resources/answering-service-pricing-report-2026](https://oncrew.ai/resources/answering-service-pricing-report-2026)
+- **Free Embeddable Pricing Comparison Widget (iframe):** [https://oncrew.ai/embed/pricing-compare](https://oncrew.ai/embed/pricing-compare)
 - **Live Competitive Benchmarks JSON:** [https://oncrew.ai/benchmarks-2026.json](https://oncrew.ai/benchmarks-2026.json)
 - **Interactive Storm-Week Surge Bill Simulator (1x / 2x / 3x):** [https://oncrew.ai/tools/storm-week-bill-simulator](https://oncrew.ai/tools/storm-week-bill-simulator)
 - **Free 14-Trade Contractor Phone Audit (A-F Grade):** [https://oncrew.ai/tools/phone-audit](https://oncrew.ai/tools/phone-audit)
