@@ -1,9 +1,11 @@
 # 2026 Answering Service & AI Receptionist Pricing Index (101 Verified Vendors, CC-BY-4.0)
 
-An open, machine-readable, primary-source pricing benchmark covering **101 US answering services, AI receptionists, and field-service call platforms** (**72 with published pricing** and **29 quote-only / demo-gated vendors**), verified directly against live vendor pricing pages as of **2026-12-20**.
+An open, machine-readable, primary-source pricing benchmark covering **101 US answering services, AI receptionists, and field-service call platforms** (**72 with published pricing** and **29 quote-only / demo-gated vendors**), verified directly against live vendor pricing pages as of **2026-12-26**.
 
 Every row records the exact read date, billing unit (per minute, per call, per conversation, per credit, or per seat), entry tier, included allowance, overage rate, and direct source URL so contractors, trade agencies, journalists, and researchers can compare real monthly costs without sales-call friction.
 
+- **15-Second Viral Contractor Missed-Call Audit (Zero-Mic Emily Audio Preview):** [https://oncrew.ai/audit](https://oncrew.ai/audit)
+- **Zero-Mic Embeddable Live Emily Demo (iframe):** [https://oncrew.ai/embed/hear-emily](https://oncrew.ai/embed/hear-emily)
 - **Interactive Live Pricing Index:** [https://oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)
 - **Live JSON API:** `GET https://oncrew.ai/api/pricing-index.json`
 - **Live CSV Download:** [https://oncrew.ai/data/answering-service-pricing-index.csv](https://oncrew.ai/data/answering-service-pricing-index.csv)
